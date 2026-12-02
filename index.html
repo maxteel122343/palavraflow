@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f7fb">
+    <title>PalavraFlow — Indonésio básico</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="PalavraFlow início">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span>PalavraFlow</span>
+        </a>
+        <div class="topbar-center">
+          <span class="language-pill"><span class="flag" aria-hidden="true">🇮🇩</span> Indonésio básico</span>
+          <span id="connection-status" class="mode-note">Workers AI · cota grátis com conta</span>
+          <button id="open-analyzer" class="analysis-open-button" type="button">Analisar texto</button>
+        </div>
+        <div class="legend" aria-label="Legenda das classes gramaticais">
+          <span><i class="swatch noun"></i>Substantivo</span>
+          <span><i class="swatch verb"></i>Verbo</span>
+          <span><i class="swatch pronoun"></i>Pronome</span>
+          <span><i class="swatch adjective"></i>Adjetivo</span>
+          <span><i class="swatch connector"></i>Conector / expressão</span>
+          <span><i class="swatch determiner"></i>Número / advérbio</span>
+        </div>
+      </header>
+
+      <section class="vocabulary-panel" aria-labelledby="vocabulary-title">
+        <div class="panel-heading">
+          <div>
+            <h1 id="vocabulary-title">Seu vocabulário ativo</h1>
+            <p><span id="page-range">1–50 de 200</span> palavras · toque para selecionar</p>
+          </div>
+          <div class="panel-tools">
+            <label class="search-box">
+              <span class="sr-only">Buscar palavra</span>
+              <span aria-hidden="true">⌕</span>
+              <input id="search-input" type="search" placeholder="Buscar palavra ou tradução..." autocomplete="off">
+              <kbd>/</kbd>
+            </label>
+            <label class="compact-control">Palavras por quadro
+              <select id="page-size" aria-label="Quantidade de palavras por quadro">
+                <option value="25">25</option>
+                <option value="50" selected>50</option>
+                <option value="100">100</option>
+                <option value="200">200</option>
+              </select>
+            </label>
+            <form id="number-form" class="number-picker">
+              <label class="sr-only" for="number-input">Selecionar palavra pelo número</label>
+              <input id="number-input" type="text" inputmode="numeric" maxlength="3" placeholder="068" autocomplete="off">
+              <button type="submit" title="Selecionar número">Ir</button>
+            </form>
+          </div>
+        </div>
+
+        <nav class="filters" aria-label="Filtrar por classe gramatical">
+          <button class="filter-chip is-active" data-filter="all" type="button">Todas</button>
+          <button class="filter-chip" data-filter="noun" type="button">Substantivos</button>
+          <button class="filter-chip" data-filter="verb" type="button">Verbos</button>
+          <button class="filter-chip" data-filter="pronoun" type="button">Pronomes</button>
+          <button class="filter-chip" data-filter="adjective" type="button">Adjetivos</button>
+          <button class="filter-chip" data-filter="connector" type="button">Conectores / expressões</button>
+          <button class="filter-chip" data-filter="determiner" type="button">Números e advérbios</button>
+        </nav>
+
+        <div class="board-controls">
+          <div class="visibility-toggles">
+            <label class="switch-control">
+              <input id="toggle-translation" type="checkbox" checked>
+              <span class="switch-track" aria-hidden="true"></span>
+              <span>Mostrar tradução</span>
+            </label>
+            <label class="switch-control memory-toggle">
+              <input id="toggle-memory" type="checkbox">
+              <span class="switch-track" aria-hidden="true"></span>
+              <span>Modo memória <small>(somente números)</small></span>
+            </label>
+          </div>
+          <div class="pagination" aria-label="Paginação do vocabulário">
+            <button id="previous-page" class="page-button" type="button" aria-label="Página anterior">‹</button>
+            <span id="page-indicator">Página 1 de 4</span>
+            <button id="next-page" class="page-button" type="button" aria-label="Próxima página">›</button>
+          </div>
+        </div>
+
+        <div class="grid-wrap">
+          <div id="word-grid" class="word-grid" aria-label="Quadro de vocabulário em indonésio" aria-live="polite"></div>
+          <div id="active-word-label" class="active-word-label" aria-live="polite" hidden></div>
+          <p id="empty-state" class="empty-state" hidden>Nenhuma palavra encontrada. Tente outra busca.</p>
+        </div>
+      </section>
+
+      <section class="sentence-builder" aria-label="Montagem de frase">
+        <div class="builder-title">
+          <strong>Monte sua frase</strong>
+          <span id="builder-hint">Toque nas palavras do quadro</span>
+        </div>
+        <div id="selected-words" class="selected-words" aria-live="polite"></div>
+        <div class="builder-actions">
+          <button id="clear-button" class="icon-button" type="button" aria-label="Limpar frase" title="Limpar frase">Limpar</button>
+          <button id="speak-button" class="secondary-button" type="button" disabled>▶ <span>Ouvir seleção</span></button>
+          <button id="send-button" class="primary-button" type="button" disabled>Gerar frase <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="analysis-dialog" class="analysis-dialog" aria-labelledby="analysis-title">
+      <div class="analysis-dialog-content">
+        <header class="analysis-header">
+          <div>
+            <p class="analysis-eyebrow">Laboratório de vocabulário</p>
+            <h2 id="analysis-title">Analise um texto em indonésio</h2>
+          </div>
+          <button id="close-analyzer" class="close-button" type="button" aria-label="Fechar análise">×</button>
+        </header>
+
+        <p class="analysis-intro">
+          Veja quais palavras do pacote aparecem e quais termos podem ser candidatos a entrar.
+          Uma amostra mostra o vocabulário deste texto, não a frequência geral do idioma.
+        </p>
+
+        <label class="analysis-label" for="analysis-text">Texto para analisar</label>
+        <textarea id="analysis-text" maxlength="12000" lang="id" placeholder="Cole aqui uma conversa ou outro texto em indonésio..."></textarea>
+        <div class="analysis-text-meta">
+          <span>Até 12.000 caracteres</span>
+          <span id="analysis-char-count">0 / 12.000</span>
+        </div>
+
+        <div class="analysis-privacy">
+          <strong>Análise local por padrão</strong>
+          <span>A contagem local acontece neste navegador e não envia o texto.</span>
+          <label>
+            <input id="analysis-ai-consent" type="checkbox">
+            Quero enviar o texto à Workers AI da Cloudflare para classificar os candidatos; isso usa a cota da conta.
+          </label>
+        </div>
+
+        <div class="analysis-actions">
+          <button id="analyze-local" class="primary-button" type="button">Analisar sem IA</button>
+          <button id="analyze-ai" class="secondary-button" type="button" disabled>Classificar com IA</button>
+        </div>
+        <p id="analysis-status" class="analysis-status" role="status" aria-live="polite"></p>
+
+        <section id="analysis-results" class="analysis-results" aria-label="Resultados da análise" hidden>
+          <div id="analysis-summary" class="analysis-summary" role="status"></div>
+          <p id="analysis-not-seen" class="analysis-not-seen"></p>
+          <details class="analysis-absent-details">
+            <summary>Ver palavras do pacote não encontradas</summary>
+            <ul id="analysis-absent-list" class="analysis-absent-list"></ul>
+          </details>
+          <div class="analysis-result-grid">
+            <section>
+              <h3>Encontradas no pacote <span class="signal-positive">+ manter como relevantes nesta amostra</span></h3>
+              <ul id="analysis-known-list" class="analysis-list"></ul>
+            </section>
+            <section>
+              <h3>Possíveis entradas <span class="signal-candidate">? revisar</span></h3>
+              <ul id="analysis-candidate-list" class="analysis-list"></ul>
+            </section>
+          </div>
+          <p class="analysis-caution">
+            Não remova uma palavra só porque ela não apareceu em um texto. Revise candidatos por contexto,
+            classe gramatical e utilidade antes de alterar o pacote.
+          </p>
+        </section>
+      </div>
+    </dialog>
+
+    <button id="chat-toggle" class="chat-toggle" type="button" aria-controls="chat-panel" aria-expanded="false">
+      <span class="chat-toggle-icon" aria-hidden="true">▰</span>
+      <span>Abrir conversa</span>
+    </button>
+
+    <aside id="chat-panel" class="chat-panel" aria-label="Conversa de prática" aria-hidden="true" hidden>
+      <header class="chat-header">
+        <div>
+          <h2>Conversa de prática</h2>
+          <p>Indonésio · nível iniciante</p>
+        </div>
+        <button id="minimize-chat" class="close-button" type="button" aria-label="Minimizar conversa" title="Minimizar">−</button>
+      </header>
+      <div id="chat-messages" class="chat-messages" aria-live="polite">
+        <div class="message assistant-message">
+          <p>Halo! Escolha palavras no quadro ou escreva uma mensagem para conversar.</p>
+          <span>Olá! Posso ajudar você a praticar indonésio básico.</span>
+        </div>
+        <div class="message assistant-message sample-message">
+          <p class="sample-text">Saya mau makan nasi.</p>
+          <span>Eu quero comer arroz.</span>
+          <button id="play-sample" class="text-button" type="button">▶ Ouvir e acompanhar no quadro</button>
+        </div>
+      </div>
+      <form id="chat-form" class="chat-compose">
+        <label class="sr-only" for="chat-input">Escreva uma mensagem</label>
+        <input id="chat-input" type="text" maxlength="500" placeholder="Escreva em português ou indonésio..." autocomplete="off">
+        <button id="chat-send" type="submit">Enviar</button>
+      </form>
+      <div class="chat-status">
+        <span class="status-dot"></span>
+        Workers AI para texto · cota grátis diária · voz id-ID do navegador
+      </div>
+    </aside>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

@@ -1,0 +1,281 @@
+{
+  "language_code": "id",
+  "language_name": "Bahasa Indonesia",
+  "edition": "package-200-pilot-1",
+  "coverage_target": "package-200",
+  "purpose": "Exercise every term in the current 200-word package across varied beginner conversation intents.",
+  "provenance": "Hand-authored pedagogical simulations; not observed speech and not frequency evidence.",
+  "native_speaker_review": "Pending",
+  "scenarios": [
+    {
+      "id": "introduction-and-family",
+      "intent": "Introduce people and talk about family",
+      "turns": [
+        "A: Halo! Siapa nama Anda?",
+        "B: Nama saya [NAMA]. Saya tinggal di desa.",
+        "A: Kamu punya keluarga?",
+        "B: Ya. Ibu, ayah, kakak, adik, dan anak di rumah.",
+        "A: Teman kamu siapa?",
+        "B: Dia guru. Mereka teman saya.",
+        "A: Kalian di mana?",
+        "B: Kami di rumah."
+      ]
+    },
+    {
+      "id": "pronouns-and-choices",
+      "intent": "Use informal pronouns and make a simple choice",
+      "turns": [
+        "A: Aku mau membaca buku ini.",
+        "B: Itu buku siapa?",
+        "A: Buku saya. Kamu mau membaca apa?",
+        "B: Saya mau membaca sesuatu; buku ini atau buku lain?",
+        "A: Kita membaca beberapa buku?",
+        "B: Ya. Semua orang membaca. Seseorang membaca sendiri."
+      ]
+    },
+    {
+      "id": "daily-routine",
+      "intent": "Describe a simple daily routine",
+      "turns": [
+        "A: Kapan kamu bangun?",
+        "B: Saya biasanya bangun pagi. Saya mandi pada pagi hari.",
+        "A: Kamu bekerja atau belajar?",
+        "B: Saya bekerja siang dan belajar malam. Saya tidur malam.",
+        "A: Kamu punya waktu pada pagi hari?",
+        "B: Ya, saya punya waktu."
+      ]
+    },
+    {
+      "id": "food-and-cooking",
+      "intent": "Talk about hunger, food, and cooking",
+      "turns": [
+        "A: Kamu lapar atau haus?",
+        "B: Saya lapar. Saya mau makan nasi, telur, sayur, dan ayam.",
+        "A: Kamu mau minum apa?",
+        "B: Air, teh, kopi atau susu. Saya juga suka buah.",
+        "A: Makanan sudah selesai?",
+        "B: Belum. Ibu memasak ikan. Saya membawa roti."
+      ]
+    },
+    {
+      "id": "market-and-money",
+      "intent": "Choose food and pay at a market",
+      "turns": [
+        "A: Kita pergi ke pasar sekarang?",
+        "B: Ya. Saya mau membeli makanan.",
+        "A: Kamu memilih roti atau buah?",
+        "B: Roti. Saya membeli dua roti dan tiga telur.",
+        "A: Roti mahal atau murah?",
+        "B: Murah. Saya punya sedikit uang.",
+        "A: Kamu membayar sekarang?",
+        "B: Ya."
+      ]
+    },
+    {
+      "id": "transport-and-distance",
+      "intent": "Choose transport and describe distance",
+      "turns": [
+        "A: Kamu pergi dari kota ke desa dengan apa?",
+        "B: Saya pergi dengan mobil, motor, bus atau kereta.",
+        "A: Jalan ke sekolah dekat atau jauh?",
+        "B: Jauh, tapi kereta cepat. Bus lambat."
+      ]
+    },
+    {
+      "id": "work-and-study",
+      "intent": "Talk about work, study, and questions",
+      "turns": [
+        "A: Pekerjaan kamu di kantor?",
+        "B: Ya. Saya bekerja di kantor.",
+        "A: Bagaimana pekerjaan kamu?",
+        "B: Pekerjaan penting, tapi pertanyaan sulit.",
+        "A: Kamu belajar bahasa dengan guru?",
+        "B: Ya. Saya membaca buku, menulis jawaban, mendengar guru, bertanya dan menjawab pertanyaan.",
+        "A: Pertanyaan mudah atau sulit?",
+        "B: Pekerjaan penting, tapi pertanyaan sulit."
+      ]
+    },
+    {
+      "id": "free-time-and-phone",
+      "intent": "Talk about hobbies and using a phone",
+      "turns": [
+        "A: Kamu suka bermain?",
+        "B: Ya, saya bermain dengan teman.",
+        "A: Kamu berjalan ke toko?",
+        "B: Tidak, saya duduk di rumah.",
+        "A: Kamu melihat sesuatu?",
+        "B: Saya melihat telepon dan memakai telepon untuk berbicara."
+      ]
+    },
+    {
+      "id": "home-and-help",
+      "intent": "Help with tasks at home",
+      "turns": [
+        "A: Tolong, kamu bisa membantu ibu?",
+        "B: Ya. Saya mengambil buku, membawa makanan dan memberi makan ayam.",
+        "A: Kamu membuka buku?",
+        "B: Ya. Saya membuka dan menutup buku.",
+        "A: Kamu menunggu siapa?",
+        "B: Saya menunggu teman. Saya duduk; dia berdiri."
+      ]
+    },
+    {
+      "id": "room-reservation",
+      "intent": "Find and reserve a room",
+      "turns": [
+        "A: Saya mencari kamar di kota.",
+        "B: Ada kamar besar, kecil, baru atau lama?",
+        "A: Kamar baru, dekat jalan.",
+        "B: Kamu mau memesan kamar?",
+        "A: Ya. Saya membayar sekarang.",
+        "B: Kamu pulang ke rumah kapan?",
+        "A: Besok."
+      ]
+    },
+    {
+      "id": "feelings-and-needs",
+      "intent": "Describe feelings and immediate needs",
+      "turns": [
+        "A: Kamu senang?",
+        "B: Tidak, saya sedih dan sibuk.",
+        "A: Kamu capek?",
+        "B: Ya. Saya mau tidur.",
+        "A: Kamu lapar atau haus?",
+        "B: Tidak. Saya sudah makan."
+      ]
+    },
+    {
+      "id": "describing-things",
+      "intent": "Describe objects, places, and difficulty",
+      "turns": [
+        "A: Kamu baik?",
+        "B: Ya, saya baik, tapi sedikit capek.",
+        "A: Rumah ini bagus?",
+        "B: Rumah besar dan cantik.",
+        "A: Jalan buruk?",
+        "B: Tidak. Jalan baru, tidak buruk.",
+        "A: Air panas?",
+        "B: Air dingin. Teh panas.",
+        "A: Pekerjaan mudah?",
+        "B: Tidak, sulit dan sangat penting."
+      ]
+    },
+    {
+      "id": "learning-and-memory",
+      "intent": "Talk about understanding and remembering",
+      "turns": [
+        "A: Kamu mengerti?",
+        "B: Tidak. Saya tidak tahu. Saya lupa jawaban.",
+        "A: Kamu bisa berpikir?",
+        "B: Saya mencoba mengingat.",
+        "A: Mengapa kamu lupa?",
+        "B: Karena saya sibuk.",
+        "A: Kamu bertanya?",
+        "B: Ya. Guru menjawab."
+      ]
+    },
+    {
+      "id": "conversation-topics",
+      "intent": "Talk about topics and make plans",
+      "turns": [
+        "A: Kamu berbicara tentang apa?",
+        "B: Tentang pekerjaan atau keluarga.",
+        "A: Kamu suka pekerjaan?",
+        "B: Tidak, saya hanya belajar karena pekerjaan penting.",
+        "A: Kalau kamu sibuk, kapan kamu datang?",
+        "B: Nanti. Jadi, kita pergi besok."
+      ]
+    },
+    {
+      "id": "negation-and-repair",
+      "intent": "Negate, ask for help, and continue",
+      "turns": [
+        "A: Kamu sudah makan?",
+        "B: Belum. Saya masih lapar.",
+        "A: Kamu makan lagi?",
+        "B: Ya, tapi jangan banyak.",
+        "A: Kamu bukan guru?",
+        "B: Bukan. Tolong, kamu bisa membantu saya?",
+        "A: Ya. Jangan lupa minum air."
+      ]
+    },
+    {
+      "id": "counting-and-amounts",
+      "intent": "Count and compare quantities",
+      "turns": [
+        "A: Berapa buku?",
+        "B: Satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh.",
+        "A: Banyak atau sedikit?",
+        "B: Banyak. Saya mau lebih banyak.",
+        "A: Seluruh buku?",
+        "B: Ya, semua buku. Ini paling banyak."
+      ]
+    },
+    {
+      "id": "calendar-and-frequency",
+      "intent": "Talk about dates and repeated activities",
+      "turns": [
+        "A: Kapan kamu pergi?",
+        "B: Kemarin saya pergi.",
+        "A: Besok pergi?",
+        "B: Ya, setiap minggu. Bulan ini, dua kali.",
+        "A: Ini pertama kali?",
+        "B: Tidak. Biasanya saya selalu pergi. Ini terakhir kali tahun ini."
+      ]
+    },
+    {
+      "id": "hot-and-cold-drinks",
+      "intent": "Compare hot and cold drinks",
+      "turns": [
+        "A: Kopi panas atau dingin?",
+        "B: Saya suka kopi panas.",
+        "A: Kamu suka kopi panas?",
+        "B: Saya suka kopi dingin."
+      ]
+    },
+    {
+      "id": "choice-and-attempt",
+      "intent": "Choose an activity and try it",
+      "turns": [
+        "A: Kamu mau membaca atau menulis?",
+        "B: Saya ingin membaca.",
+        "A: Kamu mencoba?",
+        "B: Ya, saya mencoba membaca buku lain.",
+        "A: Kamu memilih buku ini?",
+        "B: Ya. Saya membawa buku itu."
+      ]
+    },
+    {
+      "id": "location-and-people",
+      "intent": "Ask where people are",
+      "turns": [
+        "A: Di mana seseorang?",
+        "B: Seseorang di kamar.",
+        "A: Semua orang di rumah?",
+        "B: Beberapa orang di jalan. Orang lain di toko.",
+        "A: Mereka datang kapan?",
+        "B: Nanti."
+      ]
+    },
+    {
+      "id": "time-and-activities",
+      "intent": "Ask when an activity begins and ends",
+      "turns": [
+        "A: Kapan mulai?",
+        "B: Pada pagi hari.",
+        "A: Kapan selesai?",
+        "B: Pada siang hari. Saya bekerja pada malam hari."
+      ]
+    }
+  ],
+  "known_gaps": [
+    {
+      "intent": "Ask someone to repeat or speak more slowly",
+      "reason": "The current package has no clear, validated phrase for this important conversation-repair move."
+    },
+    {
+      "intent": "Thank someone or apologize",
+      "reason": "These high-value interaction moves are not represented in the current package."
+    }
+  ]
+}

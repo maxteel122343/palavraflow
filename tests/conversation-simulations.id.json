@@ -1,0 +1,145 @@
+{
+  "language_code": "id",
+  "language_name": "Bahasa Indonesia",
+  "edition": "pilot-1",
+  "purpose": "Check whether the proposed beginner core can support common conversational intents.",
+  "provenance": "Hand-authored pedagogical simulations; not observed speech and not frequency evidence.",
+  "native_speaker_review": "Pending",
+  "scenarios": [
+    {
+      "id": "greeting-and-name",
+      "intent": "Greet someone and ask their name",
+      "turns": [
+        "A: Halo! Apa nama kamu?",
+        "B: Nama saya [NAMA]. Kamu siapa?",
+        "A: Saya [NAMA]."
+      ]
+    },
+    {
+      "id": "food-and-needs",
+      "intent": "Say that you are hungry and ask for food or water",
+      "turns": [
+        "A: Kamu lapar?",
+        "B: Ya, saya lapar. Saya mau makan nasi.",
+        "A: Kamu mau minum air?",
+        "B: Ya, saya mau minum air."
+      ]
+    },
+    {
+      "id": "time-and-plans",
+      "intent": "Ask when someone is going and make a simple plan",
+      "turns": [
+        "A: Kapan kamu pergi ke rumah?",
+        "B: Saya pergi nanti. Kamu datang ke rumah?",
+        "A: Ya, saya datang nanti."
+      ]
+    },
+    {
+      "id": "where-someone-is",
+      "intent": "Ask where someone is",
+      "turns": [
+        "A: Kamu ada di mana?",
+        "B: Saya ada di rumah. Kamu di mana?",
+        "A: Saya di sekolah."
+      ]
+    },
+    {
+      "id": "work-and-study",
+      "intent": "Talk briefly about work and study",
+      "turns": [
+        "A: Kamu bekerja hari ini?",
+        "B: Ya, saya bekerja di kantor.",
+        "A: Kamu belajar di sekolah?",
+        "B: Tidak, saya belajar di rumah."
+      ]
+    },
+    {
+      "id": "shopping-and-money",
+      "intent": "Ask about price and say how much money you have",
+      "turns": [
+        "A: Roti ini mahal?",
+        "B: Tidak. Roti ini murah.",
+        "A: Kamu punya uang?",
+        "B: Saya punya sedikit uang."
+      ]
+    },
+    {
+      "id": "understanding-and-help",
+      "intent": "Say that you do not understand and ask for help",
+      "turns": [
+        "A: Kamu mengerti?",
+        "B: Tidak, saya tidak mengerti.",
+        "A: Kamu bisa membantu saya?",
+        "B: Ya, saya bisa membantu kamu."
+      ]
+    },
+    {
+      "id": "family-and-home",
+      "intent": "Talk about family members and where they are",
+      "turns": [
+        "A: Kamu punya keluarga?",
+        "B: Ya, saya punya keluarga.",
+        "A: Ibu di rumah?",
+        "B: Ibu di rumah. Ayah di kantor."
+      ]
+    },
+    {
+      "id": "free-time",
+      "intent": "Talk about reading and playing",
+      "turns": [
+        "A: Kamu suka membaca?",
+        "B: Ya, saya suka membaca buku.",
+        "A: Kamu mau bermain?",
+        "B: Ya, saya mau bermain."
+      ]
+    },
+    {
+      "id": "daily-routine",
+      "intent": "Talk about sleep and daily time",
+      "turns": [
+        "A: Kamu tidur kapan?",
+        "B: Saya tidur malam. Saya bangun pagi.",
+        "A: Kamu bekerja pagi?",
+        "B: Tidak, saya bekerja siang."
+      ]
+    },
+    {
+      "id": "transport",
+      "intent": "Ask about going to town by bus",
+      "turns": [
+        "A: Kamu pergi ke kota dengan bus?",
+        "B: Ya, saya pergi dengan bus.",
+        "A: Kamu datang kapan?",
+        "B: Saya datang nanti."
+      ]
+    },
+    {
+      "id": "quantity-and-choice",
+      "intent": "Choose a quantity when buying bread",
+      "turns": [
+        "A: Kamu mau membeli satu atau dua roti?",
+        "B: Saya mau membeli dua roti.",
+        "A: Kamu punya uang?",
+        "B: Saya punya sedikit uang."
+      ]
+    },
+    {
+      "id": "feelings-and-rest",
+      "intent": "Describe a feeling and say that you want to rest",
+      "turns": [
+        "A: Kamu senang?",
+        "B: Tidak, saya capek. Saya mau tidur."
+      ]
+    }
+  ],
+  "known_gaps": [
+    {
+      "intent": "Ask someone to repeat or speak more slowly",
+      "reason": "The current package has no clear, validated phrase for this important conversation-repair move."
+    },
+    {
+      "intent": "Thank someone or apologize",
+      "reason": "These high-value interaction moves are not represented in the current package."
+    }
+  ]
+}
