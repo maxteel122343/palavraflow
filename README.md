@@ -4,6 +4,8 @@ App de prática com 200 termos de indonésio, montagem assistida de frases, conv
 
 Consulte [Metodologia e catálogo do vocabulário](./METODOLOGIA_VOCABULARIO.md) para entender como priorizar palavras, organizar etapas de prática e evoluir para um ranking baseado em corpus.
 
+Consulte também o [Plano ChromoLanguage — notebook de conversas e podcasts](./PLANO_CHROMOLANGUAGE_NOTEBOOK.md) para a visão do produto e as etapas propostas. É um plano; os componentes futuros ainda não estão implementados.
+
 O teste piloto das conversas simuladas pode ser repetido com `node .\scripts\test-conversation-simulations.mjs`. Ele mede cobertura lexical do núcleo; não substitui revisão por falantes nem dados de conversas reais.
 
 Os testes do endpoint de classificação podem ser executados com `node --test .\tests\worker-vocabulary-analysis.test.mjs`.
